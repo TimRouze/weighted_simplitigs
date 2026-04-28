@@ -1,0 +1,8 @@
+/home/trouze/Doctorat/DATA/bcalmed/bcalmed_100.unitigs.fa:0
+/home/trouze/Doctorat/DATA/bcalmed/bcalmed_101.unitigs.fa:1
+/home/trouze/Doctorat/DATA/bcalmed/bcalmed_102.unitigs.fa:2
+/home/trouze/Doctorat/DATA/bcalmed/bcalmed_10.unitigs.fa:3
+/home/trouze/Doctorat/DATA/bcalmed/bcalmed_11.unitigs.fa:4
+/home/trouze/Doctorat/DATA/bcalmed/bcalmed_12.unitigs.fa:5
+/home/trouze/Doctorat/DATA/bcalmed/bcalmed_13.unitigs.fa:6
+/home/trouze/Doctorat/DATA/bcalmed/bcalmed_14.unitigs.fa:7

@@ -1,0 +1,15 @@
+[package]
+name = "weighted_simplitigs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.5.47", features = ["derive"] }
+num-traits = "0.2.19"
+rayon = "1.11.0"
+seq_io = "0.3.4"
+zstd = "0.13.3"
+
+[[bin]]
+name = "weighted_simplitigs"
+path = "weighted_simplitigs.rs"
